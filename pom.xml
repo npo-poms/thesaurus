@@ -147,5 +147,10 @@
         <enabled>true</enabled>
       </snapshots>
     </repository>
+    <repository>
+      <name>media gui</name>
+      <id>media-gui</id>
+      <url>https://maven.pkg.github.com/npo-poms/media-gui</url>
+    </repository>
   </repositories>
 </project>
