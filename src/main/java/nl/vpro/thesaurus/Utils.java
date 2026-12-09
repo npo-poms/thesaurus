@@ -17,8 +17,8 @@ import org.springframework.context.ApplicationContextAware;
 import org.springframework.security.core.context.SecurityContextHolder;
 import org.springframework.security.oauth2.core.user.OAuth2User;
 
-import com.fasterxml.jackson.core.JsonProcessingException;
-import com.fasterxml.jackson.databind.ObjectMapper;
+import tools.jackson.core.JacksonException;
+import tools.jackson.databind.ObjectMapper;
 
 import nl.vpro.configuration.spring.PropertiesUtil;
 import nl.vpro.domain.gtaa.Scheme;
@@ -79,7 +79,7 @@ public class Utils implements ApplicationContextAware {
      * @param enumClass The class of the enum to represent all possible values of.
      */
 
-    public static String buildJsonArray(@NonNull Class<? extends Enum<?>>  enumClass) throws JsonProcessingException {
+    public static String buildJsonArray(@NonNull Class<? extends Enum<?>>  enumClass) throws JacksonException {
         List<Map<String, String>> result = new ArrayList<>();
         for (Enum<?> type : enumClass.getEnumConstants()) {
             if (type instanceof Displayable displayable) {
@@ -99,7 +99,7 @@ public class Utils implements ApplicationContextAware {
      * @param enumClass The class of the enum to represent all possible values of.
      */
 
-    public static String buildJsonObject(@NonNull Class<? extends Enum<?>>  enumClass) throws JsonProcessingException {
+    public static String buildJsonObject(@NonNull Class<? extends Enum<?>>  enumClass) throws JacksonException {
         final Map<String, Map<String, String>> result = new HashMap<>();
         for (Enum<?> type : enumClass.getEnumConstants()) {
             if (type instanceof Displayable displayable) {

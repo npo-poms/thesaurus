@@ -2,10 +2,10 @@ package nl.vpro.thesaurus;
 
 import org.junit.jupiter.api.Test;
 
-import com.fasterxml.jackson.core.JsonProcessingException;
+import tools.jackson.core.JacksonException;
 
 import nl.vpro.domain.media.AVType;
-import nl.vpro.test.util.jackson2.Jackson2TestUtil;
+import nl.vpro.test.util.jackson3.Jackson3TestUtil;
 
 
 /**
@@ -17,8 +17,8 @@ public class UtilsTest {
 
 
     @Test
-    public void buildJsonArray() throws JsonProcessingException {
-        Jackson2TestUtil.assertThatJson(
+    public void buildJsonArray() throws JacksonException {
+        Jackson3TestUtil.assertThatJson(
             Utils.buildJsonArray(AVType.class))
             .isSimilarTo(
                 """
