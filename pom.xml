@@ -14,8 +14,8 @@
   <description>Thesaurus</description>
 
   <properties>
-    <media.gui.version>6.17-SNAPSHOT</media.gui.version> <!-- the version of the war overlay   -->
-    <media.gui.package.version>6.17.0</media.gui.package.version> <!-- the version of poms-<version>.css in it, don't rename/remove this property, it is recognized by thesaurus popup  -->
+    <media.gui.version>7.0.2</media.gui.version> <!-- the version of the war overlay   -->
+    <media.gui.package.version>7.0.2</media.gui.package.version> <!-- the version of poms-<version>.css in it, don't rename/remove this property, it is recognized by thesaurus popup  -->
   </properties>
   <scm>
     <connection>scm:git:${project.scm.url}</connection>
